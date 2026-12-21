@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/coder/websocket v1.8.16
-	github.com/lerenn/asyncapi-codegen v0.65.0
+	github.com/lerenn/asyncapi-codegen v0.65.1
 	github.com/oapi-codegen/runtime v1.10.0
 )
 
